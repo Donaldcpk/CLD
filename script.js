@@ -1,6 +1,9 @@
 class LotterySystem {
     constructor() {
-        // Fallback data if Excel fails
+        // Fallback only when ./學生名稱.xlsx fails to load.
+        // 學生名稱.xlsx is the source of truth. Do not treat these counts as
+        // consecutive numbers 1..N: classes with gaps would include withdrawn
+        // numbers (for example 4B#24) and omit later numbers (for example 4B#34).
         this.classData = {
             '1A': 27, '1B': 28, '1C': 29, '1D': 29,
             '2A': 33, '2B': 33, '2C': 33, '2D': 33,

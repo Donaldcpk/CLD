@@ -3,6 +3,15 @@
 所有本專案的變更紀錄將在此文件中詳細列出。
 格式遵循 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)，版本號遵循 [Semantic Versioning](https://semver.org/spec/v2.0.0.html)。
 
+## [Unreleased]
+
+### Changed
+- 抽獎自動載入的 `學生名稱.xlsx` 改為 2026/27 學年官方名冊（名單日期 2026-10-05），全校 654 人。缺號保留為空白，不含班人數、級總數與「全校總人數」列。
+- 官方來源檔改為 `Name_List_2627_All_(5.10.2026).xlsx`（工作表 All、插班生、退學、工作表2）。
+
+### Removed
+- 移除 2025/26 名單 `Name_List_2526_All_(2025.11.11) (1).xlsx`，避免再把它當成本學年名單。
+
 ## [2.0.0] - 2025-12-16
 
 ### Changed
